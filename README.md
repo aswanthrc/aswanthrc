@@ -7,15 +7,11 @@
 </p>
 
 <p align="center">
-  <a href="mailto:aswanthrc@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge&logo=gmail">
-  </a>
-  <a href="https://github.com/aswanthrc">
-    <img src="https://img.shields.io/badge/GitHub-aswanthrc-black?style=for-the-badge&logo=github">
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
-  </a>
+  
+[![Email](https://img.shields.io/badge/Email-aswanthrc%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aswanthrc@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-aswanthrc-181717?style=for-the-badge&logo=github)](https://github.com/aswanthrc)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-aswanthrc-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/aswanthrc)
+
 </p>
 
 ---
