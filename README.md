@@ -14,7 +14,7 @@ Senior Flutter Developer • Team Lead • Mobile Architect • AI-Assisted Deve
 
 ## 💼 About Me
 
-Senior Mobile Application Developer and Team Lead with over **10 years of experience** delivering enterprise-grade mobile applications across Flutter, Android, and iOS ecosystems.
+Senior Mobile Application Developer and Team Lead with over **12 years of experience** delivering enterprise-grade mobile applications across Flutter, Android, and iOS ecosystems.
 
 I specialize in building scalable mobile architectures, leading engineering teams, and delivering high-quality products from concept to production.
 
