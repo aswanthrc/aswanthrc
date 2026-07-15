@@ -1,17 +1,13 @@
-# 👋 Hi, I'm Aswanth Ramachandran
+<h1 align="center">Hi 👋, I'm Aswanth Ramachandran</h1>
 
-### 🚀 Team Lead | Senior Mobile Application Developer
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1000&color=0A84FF&center=true&vCenter=true&width=800&lines=Flutter+Expert;Senior+Mobile+Application+Developer;Android+%7C+iOS+%7C+Flutter;Team+Lead+%7C+Mobile+Architect;10%2B+Years+of+Experience" />
-</p>
+<h3 align="center">
+Senior Flutter Developer • Team Lead • Mobile Architect • AI-Assisted Development
+</h3>
 
 <p align="center">
-  
-[![Email](https://img.shields.io/badge/Email-aswanthrc%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aswanthrc@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-aswanthrc-181717?style=for-the-badge&logo=github)](https://github.com/aswanthrc)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aswanthrc-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/aswanthrc)
-
+📍 Dubai, UAE &nbsp;|&nbsp;
+💼 12+ Years Mobile Development &nbsp;|&nbsp;
+🚀 Flutter Specialist
 </p>
 
 ---
@@ -79,11 +75,7 @@ Corporate Travel Booking Platform
 🍎 iOS: https://apps.apple.com/in/app/airbooking-travel/id6477569529
 🤖 Android: https://play.google.com/store/apps/details?id=com.application.airbooking&hl=en_IN
 
-* Flutter, Kotlin, Swift
-* IATA / NDC Integration
-* Google Maps
-* Firebase
-* SQLite
+* Flutter, Kotlin, Swift * IATA / NDC Integration * Google Maps * Firebase * SQLite
 
 ### 🎥 Voizzit
 
@@ -92,11 +84,7 @@ Social Networking & Communication Platform
 🍎 iOS: https://apps.apple.com/app/voizzit/id1592973762
 🤖 Android: https://play.google.com/store/apps/details?id=com.voizzit&hl=en_IN
 
-* Flutter
-* Agora
-* WebRTC
-* Socket.IO
-* Social Authentication
+* Flutter * Agora * WebRTC * Socket.IO * Social Authentication
 
 ### 🏠 DistrictR
 
@@ -105,26 +93,19 @@ Real Estate Services Platform
 🍎 iOS: https://play.google.com/store/apps/details?id=me.districtr
 🤖 Android: https://play.google.com/store/apps/details?id=me.districtr
 
-* REST APIs
-* Firebase Cloud Messaging
-* Google Maps
-* Cross-platform Mobile Development
+* REST APIs * Firebase Cloud Messaging * Google Maps * Cross-platform Mobile Development
 
 ### 🏨 Yourdux
 
 Room Booking Application
 
-* Flutter
-* Stripe Payment Gateway
-* Android & iOS Support
+* Flutter * Stripe Payment Gateway * Android & iOS Support
 
 ### Middi
 
 Online service request/provider applications.
 
-* Stripe Payment Gateway
-* Location Service
-* Firebase push notification service
+* Stripe Payment Gateway * Location Service * Firebase push notification service
 
 ### TFB (Food delivery application) 
 
@@ -134,8 +115,7 @@ Online food delivery service.
 
 Social dating application
 
-* Stripe
-* Location Service.
+* Stripe * Location Service.
 
 ---
 
