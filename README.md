@@ -140,7 +140,8 @@ IIKM Business School, Kozhikode
 
 ## 📫 Let's Connect
 
-* 📧 [aswanthrc@gmail.com](mailto:aswanthrc@gmail.com)
+* 📧 Email: [aswanthrc@gmail.com](mailto:aswanthrc@gmail.com)
+* 📱 Mobile: +971 50 2717 057
 * 💼 LinkedIn: https://www.linkedin.com/in/aswanthrc
 * 🐙 GitHub: https://github.com/aswanthrc
 
