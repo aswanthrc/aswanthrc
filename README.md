@@ -6,7 +6,7 @@ Senior Flutter Developer • Team Lead • Mobile Architect • AI-Assisted Deve
 
 <p align="center">
 📍 Dubai, UAE &nbsp;|&nbsp;
-💼 12+ Years Mobile Development &nbsp;|&nbsp;
+💼 9+ Years Mobile Development &nbsp;|&nbsp;
 🚀 Flutter Specialist
 </p>
 
@@ -141,10 +141,10 @@ IIKM Business School, Kozhikode
 ## 📫 Let's Connect
 
 * 📧 Email: [aswanthrc@gmail.com](mailto:aswanthrc@gmail.com)
-* 📱 Mobile: +971 50 2717 057
+* 📱 Mobile: +971 50 2717 057 / +91 94 95575 224
 * 💼 LinkedIn: https://www.linkedin.com/in/aswanthrc
 * 💻 GitHub: https://github.com/aswanthrc
-* 🌐 Portfolio: [https://aswanthrc.github.io](https://aswanthrc.github.io/)
+* 🌐 Portfolio: https://aswanthrc.github.io
 
 ---
 
